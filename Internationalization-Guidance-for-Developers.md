@@ -1,6 +1,5 @@
 ## Switch Language
-As what we have discussed in [Proposed RFC Feature: Internationalization Support
-](https://github.com/o3de/sig-content/issues/114), language setting can be selected in Windows Installer and Project Manager. 
+As what we have discussed in [Proposed RFC Feature: Internationalization Support](https://github.com/o3de/sig-content/issues/114), language setting can be selected in Windows Installer and Project Manager. 
 
 However, there are two issues unsolved:
 1. In Windows Installer package, a combobox is needed for users to select preferred language.
