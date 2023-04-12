@@ -5,10 +5,10 @@ As what we have discussed in the RFC, language setting can be selected in Window
 
 However, there are two issues unsolved:
 1. In Windows Installer package, a combobox is needed for users to select preferred language.
-    - Issue: It seems that Thmutil Combobox in WiX Toolset v3 doesn't support ListItem as child element for populating the list, while WiX Toolset v4 hasn't been officially released. In which case, we might have to find a new way to build Windows Installer package.
+    - Issue: It seems that Thmutil Combobox in WiX Toolset v3/v4 doesn't support ListItem as child element for populating the list. In which case, we might have to find a new way to build Windows Installer package.
     - Possible solutions: 
-        1. Wait for WiX Toolset v4 to fix this issue about Thmutil Combobox.
-        2. Use Wix Schema instead Thmutil Schema to for UI to build Windows Installer package.
+        1. Wait for WiX Toolset to fix this issue about Thmutil Combobox.
+        2. Use Wix Schema instead Thmutil Schema for UI to build Windows Installer package.
         3. Use C# to implement language setting for Windows Installer package.
 2. In Project Manager, there is no suitable place to add language setting. Maybe we should add a tab like `Projects`, `Gems`, `Engine` for general settings including language setting.
 
