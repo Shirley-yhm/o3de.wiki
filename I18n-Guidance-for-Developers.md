@@ -3,7 +3,7 @@ Please read [Proposed RFC Feature: Internationalization Support](https://github.
 ## Switch Language
 As what we have discussed in the RFC, language setting can be selected in Windows Installer and Project Manager. 
 
-However, there are two issues unsolved:
+However, there are two issues unsolved and we are working on them.
 1. In Windows Installer package, a combobox is needed for users to select preferred language.
     - Issue: It seems that Thmutil Combobox in WiX Toolset v3/v4 doesn't support ListItem as child element for populating the list. In which case, we might have to find a new way to build Windows Installer package.
     - Possible solutions: 
