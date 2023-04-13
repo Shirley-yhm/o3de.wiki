@@ -12,9 +12,9 @@ However, there are two issues unsolved:
         3. Use C# to implement language setting for Windows Installer package.
 2. In Project Manager, there is no suitable place to add language setting. Maybe we should add a tab like `Projects`, `Gems`, `Engine` for general settings including language setting.
 
-In addition, since the internationalization feature is not yet finished, we should keep the entry hidden until everything is complete.
+In addition, since the i18n feature is not yet finished, we should keep the entry hidden until everything is complete.
 
-**You can modify the `SOFTWARE/O3DE/O3DE Editor/Settings/Language` value manually in the registry to make this work.** 
+**You can modify `SOFTWARE/O3DE/O3DE Editor/Settings/Language` value manually in the registry to make it work.** 
 - 0 means English, 1 means Chinese, 2 means Italian, and so on...
     ``` c++
     // Code/Framework/AzToolsFramework/AzToolsFramework/Translation/Translation.h
