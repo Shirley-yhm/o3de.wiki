@@ -29,6 +29,10 @@ In addition, since the i18n feature is not yet finished, we should keep the entr
     } // namespace AzToolsFramework
     ```
 
+- `LY_I18N_BUILD`(ON/OFF) is used to set whether to generate translation files.
+
+- `LY_I18N_LANGUAGE` is used to set languages set. For example, -DLY_I18N_LANGUAGE="zh_CN;it_IT" means Chinese and Italian tranlation files will be generated.
+
 
 
 ## Add Translations for New Module
@@ -126,11 +130,11 @@ This part introduces how to add translation for new strings.
         ```
     3. Read translations in source code where they are set on UI. The first parameter in QCoreApplication::translate() should be correspond to `<name>` node in TS file.
         ``` c++
-        // Before
+        // Before:
         groupHeader->setText(groupDisplayName.c_str());
         groupHeader->setToolTip(groupDescription.c_str());
 
-        // After.
+        // After:
         groupHeader->setText(QCoreApplication::translate("PropertyInspector", groupDisplayName.c_str()));
         groupHeader->setToolTip(QCoreApplication::translate("PropertyInspector", groupDescription.c_str()));
         ```
@@ -154,11 +158,9 @@ This part introduces how to add another language for localization. Take Italian 
 
 1. Generate TS files of Italian using lupdate.
 
-    - Add Italian into **LANGUAGES**
+    - Add Italian into **LY_I18N_LANGUAGE**
         ``` cmake
-        # Code/Editor/Translations/CMakeLists.txt
-
-        set(LANGUAGES zh_CN it_IT)
+        cmake -B ... -DLY_I18N_BUILD=ON -DLY_I18N_LANGUAGE="zh_CN;it_IT"
         ```
 
     - Folder `Code/Editor/Translations/it_IT/` will be created automatically after built.
@@ -230,13 +232,6 @@ This part introduces how to add another language for localization. Take Italian 
 
 
 4. Generate QM files from TS files of Italian using `lrelease`.
-
-    - Add Italian into **LANGUAGES**
-        ``` cmake
-        # Code/Editor/Translations/CMakeLists.txt
-
-        set(LANGUAGES zh_CN it_IT)
-        ```
 
     - Folder `Assets/Editor/Translations/it_IT/` will be created automatically after built.
 
